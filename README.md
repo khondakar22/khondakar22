@@ -1,6 +1,6 @@
 # Khondakar Readul Islam
 
-I’m a software engineer based in Darmstadt, Germany, with 9+ years of experience, including 7 years in identity and access management.
+I am a software engineer based in Darmstadt, Germany, with 9+ years of experience, including 7 years in identity and access management.
 
 ## What I work on
 
@@ -12,4 +12,4 @@ I hold an M.Sc. in Distributed Software Systems from TU Darmstadt. For my master
 
 ## Get in touch
 
-I’m open to remote freelance projects in backend engineering and identity and access management. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/khondakar-readul-islam/).
+I am open to remote freelance projects in backend engineering and identity and access management. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/khondakar-readul-islam/).
