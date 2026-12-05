@@ -1,16 +1,15 @@
-## Hi there 👋
+# Khondakar Readul Islam
 
-<!--
-**khondakar22/khondakar22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software engineer based in Darmstadt, Germany, with 9+ years of experience, including 7 years in identity and access management.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I founded [SYNAC.IO](https://synac.io) to help organizations manage who can access their buildings, software, and AI tools. I build  tools in Python, Rust, and TypeScript. I also train and deploy machine learning models.
+
+## Education and research
+
+I hold an M.Sc. in Distributed Software Systems from TU Darmstadt. For my master’s thesis, I built an access-control framework and used the Z3 solver to check access-control and compliance rules.
+
+## Get in touch
+
+I’m open to remote freelance projects in backend engineering and identity and access management. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/khondakar-readul-islam/).
